@@ -8,6 +8,5 @@ function updateBalance(value){
     balance+=value;
 }
 
-while(true){
-    console.log(20);
-}
+console.log("Hello coder army");
+console.log("Hello ji");
