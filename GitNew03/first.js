@@ -18,3 +18,6 @@ console.log("Latest Update");
 console.log("Bug Fixed");
 
 console.log(upi);
+
+// I am fixing the bug
+console.log("Bug Fixed");
